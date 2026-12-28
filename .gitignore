@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
